@@ -1,0 +1,882 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kimondo Adventures - Safari Tourism</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/dist/styles.css">
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+ </head>
+ <body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+   <div class="top-bar-content">
+    <div class="top-bar-left">
+     <div class="top-bar-item">
+      <svg class="social-icon" width="16" height="16" viewbox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+      </svg><span id="header-email">victorialekule606@gmail.com</span>
+     </div>
+     <div class="top-bar-item">
+      <svg class="social-icon" width="16" height="16" viewbox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+      </svg><span id="header-phone">+255 672 743 065</span>
+     </div>
+     <div class="top-bar-item">
+      <svg class="social-icon" width="16" height="16" viewbox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+      </svg><span id="header-location">Dar es Salaam</span>
+     </div>
+    </div>
+    <div class="top-bar-right">
+     <div class="top-bar-links"><a href="#" onclick="showPage('home'); return false;">Help</a> <a href="#" onclick="showPage('home'); return false;">Support</a> <a href="#" onclick="showPage('home'); return false;">FAQs</a>
+     </div>
+     <div class="social-icons">
+      <svg class="social-icon" viewbox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z" />
+      </svg>
+      <svg class="social-icon" viewbox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+      </svg>
+      <svg class="social-icon" viewbox="0 0 24 24"><path d="M22.46 6c-.85.38-1.78.64-2.75.76 1-.6 1.76-1.55 2.12-2.68-.93.55-1.96.95-3.06 1.17-.88-.94-2.13-1.53-3.51-1.53-2.66 0-4.81 2.16-4.81 4.81 0 .38.04.75.13 1.1-4-.2-7.54-2.12-9.91-5.04-.42.72-.66 1.55-.66 2.44 0 1.67.85 3.14 2.14 4-.79-.03-1.53-.24-2.18-.6v.06c0 2.33 1.66 4.28 3.86 4.72-.4.11-.83.17-1.27.17-.31 0-.62-.03-.92-.08.62 1.94 2.42 3.35 4.55 3.39-1.67 1.31-3.77 2.09-6.05 2.09-.39 0-.78-.02-1.17-.07 2.18 1.4 4.77 2.21 7.55 2.21 9.06 0 14-7.5 14-14 0-.21 0-.42-.02-.63.96-.69 1.8-1.56 2.46-2.55z" />
+      </svg>
+      <svg class="social-icon" viewbox="0 0 24 24"><path d="M9.04 21.54c0 .28-.24.5-.53.5H6.77c-.29 0-.53-.22-.53-.5V10.2h2.8v11.34zm-1.4-12.9c-.92 0-1.66-.74-1.66-1.66s.74-1.66 1.66-1.66 1.66.74 1.66 1.66-.74 1.66-1.66 1.66zM20.5 22h-2.95c-.3 0-.54-.24-.54-.54v-5.7c0-1.28.05-2.92-1.78-2.92-1.42 0-1.7 1.11-1.77 2.14v6.48c0 .3-.24.54-.54.54h-2.82c-.3 0-.54-.24-.54-.54V10.2c0-.3.24-.54.54-.54h2.82c.3 0 .54.24.54.54v.92c.6-.92 1.52-1.47 2.96-1.47 3.16 0 3.62 2.13 3.62 4.92v7.43c0 .3-.24.54-.54.54z" />
+      </svg>
+     </div>
+    </div>
+   </div>
+  </div>
+  
+  <!-- Header -->
+  <header class="header">
+   <div class="header-content">
+    <div class="logo" style="display: flex; align-items: center; gap: 10px;"><img src="img/kimondo_logo.png" alt="Kimondo Logo" style="height: 45px; width: auto;" onerror="this.style.display='none'">
+    </div>
+    <nav class="nav"><a onclick="showPage('home')">Home</a> <a onclick="showPage('about')">About</a> <a onclick="showPage('safaris')">Safaris</a> <a onclick="showPage('destinations')">Destinations</a> <a onclick="showPage('blog')">Blog</a> <a onclick="showPage('contact')">Contact</a>
+    </nav>
+    <button class="btn btn-secondary" style="width: auto; margin: 0 5px;" onclick="openEnquiryModal()">Enquire Now</button>
+    <div class="hamburger" onclick="toggleMobileMenu()"><span></span> <span></span> <span></span>
+    </div>
+   </div>
+  </header>
+  
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+   <div class="mobile-menu-content">
+    <div class="mobile-search"><input type="text" placeholder="Search...">
+    </div>
+    <nav class="mobile-nav"><a onclick="showPage('home'); toggleMobileMenu()">Home</a> <a onclick="showPage('about'); toggleMobileMenu()">About</a> <a onclick="showPage('safaris'); toggleMobileMenu()">Safaris</a> <a onclick="showPage('destinations'); toggleMobileMenu()">Destinations</a> <a onclick="showPage('blog'); toggleMobileMenu()">Blog</a> <a onclick="showPage('contact'); toggleMobileMenu()">Contact</a>
+    </nav>
+   </div>
+  </div>
+  
+  <!-- Home Page -->
+  <div id="home-page" class="page active">
+    <!-- Hero Section -->
+   <section class="hero">
+    <div class="hero-content">
+     <h1 id="hero-headline">Safari Dreams Begin Here!</h1>
+     <p id="hero-subtext">Discover Tanzania, not just its places, but its spirit.</p><button class="btn btn-primary">
+      <svg width="20" height="20" viewbox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z" />
+      </svg> Watch Video </button>
+    </div>
+   </section>
+   
+   <!-- Top Destinations -->
+    <section class="section section-gray">
+    <div class="container">
+        <h2 class="section-title">Our Signature Safari Experiences</h2>
+        <p class="section-subtitle">Explore Tanzania's most breathtaking safari destinations</p>
+    </div>
+    <div class="carousel-wrapper">
+        <div class="carousel-container">
+            <div class="carousel-arrow left" onclick="moveCarousel(-1)">
+                <svg viewbox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" /></svg>
+            </div>
+            <div class="carousel-track" id="carousel-track">
+                <div class="card" onclick="showPage('destination-detail', 'Serengeti')">
+                    <div class="card-image" style="background-image: url('img/serengeti.jpg');"></div>
+                    <div class="card-content">
+                        <h3 class="card-title">Serengeti</h3>
+                        <p class="card-text">Witness the Great Migration and experience the endless plains teeming with wildlife.</p>
+                        <div class="card-content-footer">
+                        <div class="card-actions">
+                            <div class="card-badge">Wildlife</div>
+                        </div>
+                        <p style="font-size: 14px; font-weight: 700; color: #6d4419; margin: 9px 0;">From $1,250</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" onclick="showPage('destination-detail', 'Ngorongoro')">
+                    <div class="card-image" style="background-image: url('img/ngorongoro.jpeg');"></div>
+                    <div class="card-content">
+                        <h3 class="card-title">Ngorongoro Crater</h3>
+                        <p class="card-text">Discover the world's largest intact volcanic caldera, home to the Big Five and breathtaking landscapes.</p>
+                        <div class="card-content-footer">
+                        <div class="card-actions">
+                            <div class="card-badge">Natural Wonder</div>
+                        </div>
+                        <p style="font-size: 14px; font-weight: 100; color: #6d4419; margin: 9px 0;">From $1,250</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" onclick="showPage('destination-detail', 'Zanzibar')">
+                    <div class="card-image" style="background-image: url('img/zanzibar.jpg');"></div>
+                        <div class="card-content">
+                            <h3 class="card-title">Zanzibar Island</h3>
+                            <p class="card-text">Pristine white-sand beaches and explore the rich cultural heritage of historic Stone Town.</p>
+                            <div class="card-content-footer">
+                            <div class="card-actions">
+                                <div class="card-badge">Beach Paradise</div>
+                            </div>
+                            <p style="font-size: 14px; font-weight: 100; color: #6d4419; margin: 9px 0;">From $1,250</p>
+                            </div>
+                        </div>
+                </div>
+                <div class="card">
+                    <div class="card-image" style="background-image: url('img/Tarangire.jpg');"></div>
+                    <div class="card-content">
+                        <h3 class="card-title">Tarangire</h3>
+                        <p class="card-text">Famous for its massive elephant herds and iconic ancient baobab trees dotting the landscape.</p>
+                        <div class="card-content-footer">
+                            <div class="card-actions">
+                                <div class="card-badge">Wildlife</div>
+                            </div>
+                            <p style="font-size: 14px; font-weight: 100; color: #6d4419; margin: 9px 0;">From $1,250</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="card" onclick="showPage('destination-detail', 'Manyara')">
+                    <div class="card-image" style="background-image: url('img/manyara.jpg');"></div>
+                        <div class="card-content">
+                            <h3 class="card-title">Lake Manyara</h3>
+                            <p class="card-text">Tree-climbing lions and diverse birdlife in a stunning setting between the Great Rift Valley.</p>
+                            <div class="card-content-footer">
+                                <div class="card-actions">
+                                    <div class="card-badge">Rift Valley</div>
+                                </div>
+                                <p style="font-size: 14px; font-weight: 100; color: #6d4419; margin: 9px 0;">From $1,250</p>
+                            </div>
+                        </div>
+                </div>
+                <div class="card" onclick="showPage('destination-detail', 'Kilimanjaro')">
+                <div class="card-image" style="background-image: url('img/kilimanjaro.jpeg');"></div>
+                    <div class="card-content">
+                        <h3 class="card-title">Mount Kilimanjaro</h3>
+                        <p class="card-text">Conquer Africa's highest peak and experience diverse ecosystems from rainforest to arctic summit.</p>
+                        <div class="card-content-footer">
+                            <div class="card-actions">
+                                <div class="card-badge">Adventure</div>
+                            </div>
+                            <p style="font-size: 14px; font-weight: 100; color: #6d4419; margin: 9px 0;">From $1,250</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-arrow right" onclick="moveCarousel(1)">
+                <svg viewbox="0 0 24 24"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" /></svg>
+            </div>
+        </div>
+        <div class="explore-more-container">
+        <button class="btn-explore" onclick="showPage('destinations')">Explore All</button>
+        </div>
+    </div>
+    </section>
+
+  <!-- Latest Blog -->
+   <section class="section">
+    <div class="container">
+     <h2 class="section-title">Our Latest Blog</h2>
+     <div class="grid">
+      <div class="card" onclick="showPage('blog-detail', 'Best Time')" style="cursor: pointer;">
+       <div class="card-image" style="background-image: url('img/safari.jpg');">
+        <div class="card-image-overlay"><span class="read-more-text">Read More →</span>
+        </div>
+       </div>
+       <div class="card-content">
+        <h3 class="card-title">Best Time to Visit Tanzania</h3>
+        <p class="card-text">Planning your safari? Learn about the best seasons for wildlife viewing and weather conditions.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">January 15, 2025</div>
+            </div>
+        </div>
+       </div>
+      </div>
+      <div class="card"  onclick="showPage('blog-detail', 'Best Time')" style="cursor: pointer;">
+       <div class="card-image" style="background-image: url('img/Migration.jpg');">
+        <div class="card-image-overlay"><span class="read-more-text">Read More →</span>
+        </div>
+       </div>
+       <div class="card-content">
+        <h3 class="card-title">The Great Migration Guide</h3>
+        <p class="card-text">Everything you need to know about witnessing one of nature's most spectacular events.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">January 20, 2025</div>
+            </div>
+        </div>
+       </div>
+      </div>
+      <div class="card" onclick="showPage('blog-detail', 'Best Time')" style="cursor: pointer;">
+       <div class="card-image" style="background-image: url('img/photography.jpg');">
+        <div class="card-image-overlay"><span class="read-more-text">Read More →</span>
+        </div>
+       </div>
+       <div class="card-content">
+        <h3 class="card-title">Safari Photography Tips</h3>
+        <p class="card-text">Capture stunning wildlife photos with our expert photography advice and techniques.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">March 12, 2025</div>
+            </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+    <div class="explore-more-container"><button class="btn-explore" onclick="showPage('blog')">Show More</button>
+    </div>
+   </section>
+  </div>
+  
+  <!-- About Page -->
+  <div id="about-page" class="page">
+   <section class="section">
+    <div class="container">
+     <h2 class="section-title" id="about-title">About Kimondo Adventures</h2>
+     <div class="about-content">
+      <div>
+       <p style="margin-bottom: 20px; line-height: 1.8; color: #555555;">With over 2 years of experience in Tanzania's tourism industry, Kimondo Adventures has been creating unforgettable safari experiences for travelers from around the world.</p>
+       <h3 style="color: #308231; margin-bottom: 15px;">Our Mission</h3>
+       <p style="margin-bottom: 20px; line-height: 1.8; color: #555555;" id="mission-text">To offer unforgettable safari experiences while promoting sustainable tourism and supporting local communities.</p>
+       <ul class="checklist">
+        <li>Expert local guides with deep knowledge of wildlife and culture</li>
+        <li>Sustainable tourism practices that protect our environment</li>
+        <li>Customized itineraries tailored to your preferences</li>
+        <li>24/7 support throughout your journey</li>
+       </ul>
+      </div>
+      <div style="background: url('img/about.jpg'); background-size: cover; background-position: center; border-radius: 12px; height: 400px; display: flex; align-items: center; justify-content: center;">
+      </div>
+     </div>
+     <h3 style="text-align: center; font-size: 32px; margin-bottom: 40px; color: #308231;">Why Choose Us</h3>
+     <div class="stats-grid">
+      <div class="stat-box">
+       <div class="stat-number">
+        50+
+       </div>
+       <div class="stat-label">
+        Happy Travelers
+       </div>
+      </div>
+      <div class="stat-box">
+       <div class="stat-number">
+        2+
+       </div>
+       <div class="stat-label">
+        Years Experience
+       </div>
+      </div>
+      <div class="stat-box">
+       <div class="stat-number">
+        15+
+       </div>
+       <div class="stat-label">
+        Destinations
+       </div>
+      </div>
+      <div class="stat-box">
+       <div class="stat-number">
+        24/7
+       </div>
+       <div class="stat-label">
+        Support
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </div>
+  
+  <!-- Safaris Page -->
+  <div id="safaris-page" class="page">
+   <section class="section">
+    <div class="container">
+        <h2 class="section-title">Safari Packages</h2>
+        <p class="section-subtitle">Choose from our carefully crafted safari experiences</p>
+        <div class="grid">
+        <div class="card" onclick="showPage('safari-detail', 'Classic Serengeti')" style="cursor: pointer;">
+            <div class="card-image" style="background-image: url('img/serengeti.jpg');">
+                <div class="card-image-overlay"><span class="read-more-text">View Details →</span>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Classic Serengeti Safari</h3>
+                <p class="card-text">3 days exploring the endless plains, witnessing the Big Five and experiencing authentic bush life.</p>
+                <div class="card-content-footer">
+                    <div class="card-actions">
+                        <div class="card-badge">From $2,850</div>
+                    </div>
+                </div>
+            </div>
+      </div>
+
+        <div class="card" onclick="showPage('safari-detail', 'Ngorongoro')" style="cursor: pointer;">
+            <div class="card-image" style="background-image: url('img/ngorongoro.jpeg');">
+                <div class="card-image-overlay"><span class="read-more-text">View Details →</span>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Ngorongoro Crater Adventure</h3>
+                <p class="card-text">2 days among giant baobabs and massive elephant herds in this hidden gem.</p>
+                <div class="card-content-footer">
+                    <div class="card-actions">
+                        <div class="card-badge">From $2,850</div>
+                    </div>
+                </div>
+            </div>
+    </div>
+ 
+        <div class="card" onclick="showPage('safari-detail', 'Ngorongoro')" style="cursor: pointer;">
+            <div class="card-image" style="background-image: url('img/tarangire-safari.jpg');">
+                <div class="card-image-overlay"><span class="read-more-text">View Details →</span>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3 class="card-title">Tarangire Elephant Safari</h3>
+                <p class="card-text">2 days among giant baobabs and massive elephant herds in this hidden gem.</p>
+                <div class="card-content-footer">
+                    <div class="card-actions">
+                        <div class="card-badge">From $2,850</div>
+                    </div>
+                </div>
+            </div>
+      </div>
+      <div class="card" onclick="showPage('safari-detail', 'Grand Circuit')" style="cursor: pointer;">
+        <div class="card-image" style="background-image: url('img/Grand-Tanzania-Circuit.jpeg');">
+            <div class="card-image-overlay"><span class="read-more-text">View Details →</span>
+            </div>
+        </div>
+        <div class="card-content">
+            <h3 class="card-title">Grand Tanzania Circuit</h3>
+            <p class="card-text">7 days covering Serengeti, Ngorongoro, Tarangire, and Lake Manyara.</p>
+            <div class="card-content-footer">
+                <div class="card-actions">
+                    <div class="card-badge">From $2,850</div>
+                </div>
+            </div>
+        </div>
+      </div>
+
+        </div>
+    </div>
+   </section>
+  </div>
+  
+  <!-- Safari Detail Page -->
+  <div id="safari-detail-page" class="page">
+   <section class="section">
+    <div class="container">
+     <div class="safari-hero">
+      <div class="slider-arrow left" onclick="alert('Previous image')">
+       <svg width="24" height="24" viewbox="0 0 24 24" fill="white"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+       </svg>
+      </div>
+      <div style="text-align: center; color: white;">
+       <h1 style="font-size: 48px; margin-bottom: 10px;">Classic Serengeti Safari</h1>
+       <p style="font-size: 20px;">3 Days in the Serengeti</p>
+      </div>
+      <div class="slider-arrow right" onclick="alert('Next image')">
+       <svg width="24" height="24" viewbox="0 0 24 24" fill="white"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+       </svg>
+      </div>
+      <div class="price-badge">
+       2 Days - $2,850
+      </div>
+     </div>
+     <div style="text-align: center; margin-bottom: 40px;">
+      <p style="font-size: 18px; color: #555555; margin-bottom: 20px;">Experience the magic of the Serengeti with our expertly guided safari adventure.</p>
+     </div>
+     <div class="safari-details-grid">
+      <div>
+       <h3 style="color: #308231; margin-bottom: 20px;">Overview</h3>
+       <p style="line-height: 1.8; color: #555555; margin-bottom: 30px;">Embark on an unforgettable journey through the Serengeti, home to the world's most spectacular wildlife. This 3-day safari offers incredible game drives, comfortable accommodation, and expert guidance through one of Africa's most iconic landscapes.</p>
+       <h3 style="color: #308231; margin-bottom: 20px;">Highlights</h3>
+       <ul class="highlights-list">
+        <li>Full-day game drives in the Serengeti</li>
+        <li>Opportunity to see the Big Five</li>
+        <li>Scenic plains and diverse wildlife</li>
+        <li>Professional English-speaking guide</li>
+        <li>Comfortable lodge accommodation</li>
+        <li>All meals included</li>
+       </ul>
+       <h3 style="color: #308231; margin: 30px 0 20px;">What's Included</h3>
+       <ul class="highlights-list">
+        <li>Accommodation in safari lodges</li>
+        <li>All meals (breakfast, lunch, dinner)</li>
+        <li>Park entrance fees</li>
+        <li>4x4 safari vehicle with pop-up roof</li>
+        <li>Professional guide services</li>
+        <li>Bottled water during game drives</li>
+       </ul>
+       <h3 style="color: #308231; margin: 30px 0 20px;">Not Included</h3>
+       <ul class="highlights-list">
+        <li>International flights</li>
+        <li>Travel insurance</li>
+        <li>Personal expenses and tips</li>
+        <li>Alcoholic beverages</li>
+       </ul>
+       <h3 style="color: #308231; margin: 30px 0 20px;">Itinerary</h3>
+       <div class="itinerary-item">
+        <div class="itinerary-header" onclick="toggleItinerary(this)"><span>Day 1: Arrival at Serengeti</span> <span>▼</span>
+        </div>
+        <div class="itinerary-content">
+         Depart from Arusha early morning and drive to Serengeti National Park. Enjoy game viewing en route. Afternoon game drive in the central Serengeti. Dinner and overnight at safari lodge.
+        </div>
+       </div>
+       <div class="itinerary-item">
+        <div class="itinerary-header" onclick="toggleItinerary(this)"><span>Day 2: Full Day Serengeti</span> <span>▼</span>
+        </div>
+        <div class="itinerary-content">
+         Full day of game drives in the Serengeti. Morning and afternoon game viewing with picnic lunch in the bush. Track the Big Five and witness the incredible wildlife diversity. Return to lodge for dinner.
+        </div>
+       </div>
+       <div class="itinerary-item">
+        <div class="itinerary-header" onclick="toggleItinerary(this)"><span>Day 3: Serengeti to Arusha</span> <span>▼</span>
+        </div>
+        <div class="itinerary-content">
+         Early morning game drive. After breakfast, depart for Arusha with game viewing en route. Arrive in Arusha late afternoon with unforgettable memories.
+        </div>
+       </div>
+       <h3 style="color: #555555; margin: 30px 0 20px;">Rates</h3>
+       <p style="font-size: 20px; font-style: italic; font-weight: 700; color: #308231; margin-bottom: 20px;">From $980 per person</p><button class="btn btn-secondary" onclick="openEnquiryModal()">Request Quote</button>
+      </div>
+      <div class="booking-card">
+       <h3>Let's Plan Your Safari</h3>
+       <div class="trip-details">
+        <div class="trip-detail-item">
+         <svg width="24" height="24" viewbox="0 0 24 24" fill="#308231"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+         </svg>
+         <div><strong>Accommodation</strong>
+          <div style="color: #555555; font-size: 14px;">
+           Ngare Sero Lodge
+          </div>
+         </div>
+        </div>
+        <div class="trip-detail-item">
+         <svg width="24" height="24" viewbox="0 0 24 24" fill="#308231"><path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z" />
+         </svg>
+         <div><strong>Meals</strong>
+          <div style="color: #555555; font-size: 14px;">
+           Breakfast, Lunch &amp; Dinner
+          </div>
+         </div>
+        </div>
+        <div class="trip-detail-item">
+         <svg width="24" height="24" viewbox="0 0 24 24" fill="#308231"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z" />
+         </svg>
+         <div><strong>Guide</strong>
+          <div style="color: #555555; font-size: 14px;">
+           Professional guide
+          </div>
+         </div>
+        </div>
+        <div class="trip-detail-item">
+         <svg width="24" height="24" viewbox="0 0 24 24" fill="#308231"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z" />
+         </svg>
+         <div><strong>Transport</strong>
+          <div style="color: #555555; font-size: 14px;">
+           4x4 Safari Vehicle
+          </div>
+         </div>
+        </div>
+       </div><button class="btn btn-secondary" style="width: auto; margin-top: 20px;" onclick="openEnquiryModal()">Enquire Now</button>
+      </div>
+     </div>
+    </div>
+   </section>
+  </div>
+  
+  <!-- Destinations Page -->
+  <div id="destinations-page" class="page">
+   <section class="section">
+    <div class="container">
+     <h2 class="section-title">Unforgettable Places to Visit</h2>
+     <p class="section-subtitle">Discover nature, culture, and adventure across Tanzania</p>
+     <div class="filter-bar"><button class="filter-btn active" onclick="filterDestinations('all')">All</button> <button class="filter-btn" onclick="filterDestinations('wildlife')">Wildlife</button> <button class="filter-btn" onclick="filterDestinations('beach')">Beach</button> <button class="filter-btn" onclick="filterDestinations('culture')">Culture</button>
+      <div class="search-bar"><input type="text" placeholder="Search destinations..." oninput="searchDestinations(this.value)">
+      </div>
+     </div>
+     <div class="grid" id="destinations-grid">
+      <div class="card" data-category="wildlife" onclick="showPage('destination-detail', 'Serengeti')">
+       <div class="card-image" style="background-image: url('img/serengeti.jpg');"></div>
+       <div class="card-content">
+            <h3 class="card-title">Serengeti National Park</h3>
+            <p class="card-text">Home to the Great Migration and endless plains filled with wildlife.</p>
+            <div class="card-content-footer">
+                <div class="card-actions">
+                    <div class="card-badge">Wildlife</div>
+                </div>
+                <p style="font-size: 14px; font-weight: 700; color: #6d4419; margin: 9px 0;">From $1,250</p>
+            </div>
+        </div>
+       </div>
+
+      <div class="card" data-category="wildlife" onclick="showPage('destination-detail', 'Ngorongoro')">
+       <div class="card-image" style="background-image: url('img/ngorongoro.jpeg');"></div>
+       <div class="card-content">
+        <h3 class="card-title">Ngorongoro Crater</h3>
+        <p class="card-text">World's largest intact volcanic caldera with incredible wildlife density.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">Wildlife</div>
+            </div>
+            <p style="font-size: 14px; font-weight: 700; color: #6d4419; margin: 9px 0;">From $1,250</p>
+        </div>
+       </div>
+      </div>
+      <div class="card" data-category="beach" onclick="showPage('destination-detail', 'Zanzibar')">
+       <div class="card-image" style="background-image: url('img/zanzibar.jpg');"></div>
+       <div class="card-content">
+        <h3 class="card-title">Zanzibar Island</h3>
+        <p class="card-text">Pristine beaches, turquoise waters, and rich cultural heritage.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">Beaches</div>
+            </div>
+            <p style="font-size: 14px; font-weight: 700; color: #6d4419; margin: 9px 0;">From $1,250</p>
+        </div>
+       </div>
+      </div>
+      <div class="card" data-category="wildlife" onclick="showPage('destination-detail', 'Tarangire')">
+       <div class="card-image" style="background-image: url('img/tarangire-safari.jpg');"></div>
+       <div class="card-content">
+        <h3 class="card-title">Tarangire National Park</h3>
+        <p class="card-text">Famous for massive elephant herds and iconic baobab trees.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">Wildlife</div>
+            </div>
+            <p style="font-size: 14px; font-weight: 700; color: #6d4419; margin: 9px 0;">From $1,250</p>
+        </div>
+       </div>
+      </div>
+      <div class="card" data-category="wildlife" onclick="showPage('destination-detail', 'Manyara')">
+       <div class="card-image" style="background-image: url('img/manyara.jpg');"></div>
+       <div class="card-content">
+        <h3 class="card-title">Lake Manyara</h3>
+        <p class="card-text">Tree-climbing lions and diverse birdlife in a stunning setting.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">Wildlife</div>
+            </div>
+            <p style="font-size: 14px; font-weight: 700; color: #6d4419; margin: 9px 0;">From $1,250</p>
+        </div>
+       </div>
+      </div>
+      <div class="card" data-category="culture" onclick="showPage('destination-detail', 'Stone Town')">
+       <div class="card-image" style="background-image: url('img/stone.jpg');"></div>
+       <div class="card-content">
+        <h3 class="card-title">Stone Town</h3>
+        <p class="card-text">Historic heart of Zanzibar with winding alleys and ancient architecture.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">Wildlife</div>
+            </div>
+            <p style="font-size: 14px; font-weight: 700; color: #6d4419; margin: 9px 0;">From $1,250</p>
+        </div>
+       </div>
+      </div>
+      <div class="card" data-category="wildlife" onclick="showPage('destination-detail', 'Arusha')">
+       <div class="card-image" style="background-image: url('img/Arusha.jpg');"></div>
+       <div class="card-content">
+        <h3 class="card-title">Arusha National Park</h3>
+        <p class="card-text">Diverse landscapes from crater lakes to Mount Meru's slopes.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">Wildlife</div>
+            </div>
+            <p style="font-size: 14px; font-weight: 700; color: #6d4419; margin: 9px 0;">From $1,250</p>
+        </div>
+       </div>
+      </div>
+      <div class="card" data-category="beach" onclick="showPage('destination-detail', 'Pemba')">
+       <div class="card-image" style="background-image: url('img/pemba.jpg');"></div>
+       <div class="card-content">
+        <h3 class="card-title">Pemba Island</h3>
+        <p class="card-text">Untouched paradise with world-class diving and pristine beaches.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">Wildlife</div>
+            </div>
+            <p style="font-size: 14px; font-weight: 700; color: #6d4419; margin: 9px 0;">From $1,250</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </div>
+  
+  <!-- Destination Detail Page -->
+  <div id="destination-detail-page" class="page">
+   <section class="section">
+    <div class="container">
+     <div class="safari-hero">
+      <div class="slider-arrow left">
+       <svg width="24" height="24" viewbox="0 0 24 24" fill="white"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+       </svg>
+      </div>
+      <div style="text-align: center; color: white;">
+       <h1 style="font-size: 48px;">Serengeti National Park</h1>
+      </div>
+      <div class="slider-arrow right">
+       <svg width="24" height="24" viewbox="0 0 24 24" fill="white"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+       </svg>
+      </div>
+      <div class="price-badge">
+       2 Days - $540
+      </div>
+     </div>
+     <div style="margin: 40px 0;">
+      <p style="font-size: 18px; line-height: 1.8; color: #555555; margin-bottom: 30px;">The Serengeti is one of the most famous wildlife destinations in the world. Its name means "endless plains" in the Maasai language, and it truly lives up to this description. Home to the Great Migration, the Serengeti offers unparalleled wildlife viewing opportunities year-round.</p>
+      <h3 style="color: #308231; margin-bottom: 20px;">What to Expect</h3>
+      <ul class="highlights-list">
+       <li>Witness the Great Migration (seasonal)</li>
+       <li>See the Big Five in their natural habitat</li>
+       <li>Endless plains stretching to the horizon</li>
+       <li>Diverse ecosystems from grasslands to woodlands</li>
+       <li>Incredible predator-prey interactions</li>
+       <li>Stunning sunrises and sunsets</li>
+      </ul>
+      <h3 style="color: #308231; margin: 30px 0 20px;">Best Time to Visit</h3>
+      <p style="line-height: 1.8; color: #555555; margin-bottom: 30px;">The Serengeti can be visited year-round, but the best time depends on what you want to see. December to March is calving season, while June to October offers the dramatic river crossings of the Great Migration.</p><button class="btn btn-primary" onclick="openEnquiryModal()">Plan Your Visit</button>
+     </div>
+    </div>
+   </section>
+  </div>
+  
+  <!-- Blog Page -->
+  <div id="blog-page" class="page">
+   <section class="section">
+    <div class="container">
+     <h2 class="section-title">Safari Blog &amp; Travel Tips</h2>
+     <p class="section-subtitle">Expert advice and stories from the field</p>
+     <div class="grid">
+
+    <div class="card" onclick="showPage('blog-detail', 'Best Time')" style="cursor: pointer;">
+       <div class="card-image" style="background-image: url('img/safari.jpg');">
+            <div class="card-image-overlay"><span class="read-more-text">Read More →</span>
+            </div>
+       </div>
+       <div class="card-content">
+            <h3 class="card-title">Best Time to Visit Tanzania</h3>
+            <p class="card-text">Planning your safari? Learn about the best seasons for wildlife viewing and weather conditions.</p>
+            <div class="card-content-footer">
+                <div class="card-actions">
+                    <div class="card-badge">January 15, 2025</div>
+                </div>
+            </div>
+       </div>
+    </div>
+    <div class="card"  onclick="showPage('blog-detail', 'Best Time')" style="cursor: pointer;">
+       <div class="card-image" style="background-image: url('img/Migration.jpg');">
+        <div class="card-image-overlay"><span class="read-more-text">Read More →</span>
+        </div>
+       </div>
+       <div class="card-content">
+        <h3 class="card-title">The Great Migration Guide</h3>
+        <p class="card-text">Everything you need to know about witnessing one of nature's most spectacular events.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">January 20, 2025</div>
+            </div>
+        </div>
+       </div>
+    </div>
+    <div class="card" onclick="showPage('blog-detail', 'Best Time')" style="cursor: pointer;">
+       <div class="card-image" style="background-image: url('img/photography.jpg');">
+        <div class="card-image-overlay"><span class="read-more-text">Read More →</span>
+        </div>
+       </div>
+       <div class="card-content">
+        <h3 class="card-title">Safari Photography Tips</h3>
+        <p class="card-text">Capture stunning wildlife photos with our expert photography advice and techniques.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">March 12, 2025</div>
+            </div>
+        </div>
+       </div>
+      </div>
+      <div class="card" onclick="showPage('blog-detail', 'Packing')" style="cursor: pointer;">
+       <div class="card-image" style="background-image: url('img/what-to-pack.jpg');">
+        <div class="card-image-overlay"><span class="read-more-text">Read More →</span>
+        </div>
+       </div>
+       <div class="card-content">
+        <h3 class="card-title">What to Pack for Safari</h3>
+        <p class="card-text">A comprehensive packing list to ensure you have everything you need for a comfortable and successful safari adventure.</p>
+        <div class="card-content-footer">
+            <div class="card-actions">
+                <div class="card-badge">March 25, 2025</div>
+            </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </div>
+  
+  <!-- Blog Detail Page -->
+  <div id="blog-detail-page" class="page">
+   <section class="section">
+    <div class="container" style="max-width: 800px;">
+     <h1 style="font-size: 42px; color: #308231; margin-bottom: 20px;">Best Time to Visit Tanzania</h1>
+     <p style="color: #555555; margin-bottom: 30px;">Published on January 15, 2025 | Safari Planning</p>
+     <div style="background: url('img/time.jpg'); background-size: cover; background-position: center; height: 400px; border-radius: 12px; margin-bottom: 40px;">
+     </div>
+     <div style="line-height: 1.8; color: #555555;">
+      <p style="margin-bottom: 20px;">Tanzania is a year-round safari destination, but the best time to visit depends on what you want to experience. Understanding the seasons and wildlife patterns will help you plan the perfect safari adventure.</p>
+      <h3 style="color: #308231; margin: 30px 0 15px;">Dry Season (June to October)</h3>
+      <p style="margin-bottom: 20px;">This is considered the best time for wildlife viewing. Animals congregate around water sources, making them easier to spot. The weather is pleasant with clear skies and minimal rainfall. This is also the peak season for witnessing the Great Migration river crossings.</p>
+      <h3 style="color: #308231; margin: 30px 0 15px;">Wet Season (November to May)</h3>
+      <p style="margin-bottom: 20px;">The wet season brings lush landscapes and is excellent for bird watching. December to March is calving season in the southern Serengeti, offering incredible predator action. The parks are less crowded and prices are often lower.</p>
+      <h3 style="color: #308231; margin: 30px 0 15px;">Migration Timing</h3>
+      <p style="margin-bottom: 20px;">The Great Migration follows a circular route through the Serengeti and Masai Mara. January to March sees calving in the southern Serengeti, while June to October offers dramatic river crossings in the northern Serengeti and Masai Mara.</p><button class="btn btn-primary" style="margin-top: 30px;" onclick="openEnquiryModal()">Plan Your Safari</button>
+     </div>
+    </div>
+   </section>
+  </div>
+  
+  <!-- Contact Page -->
+  <div id="contact-page" class="page">
+   <section class="section">
+    <div class="container">
+     <h2 class="section-title">Contact Us</h2>
+     <p class="section-subtitle">Get in touch with our safari experts</p>
+     <div class="contact-grid">
+      <div class="contact-info">
+       <h3 style="color: #308231; margin-bottom: 30px;">Let's Start Planning</h3>
+       <p style="line-height: 1.8; color: #555555; margin-bottom: 30px;">Have questions about our safaris? Want to customize your itinerary? Our team is here to help you plan the perfect Tanzania adventure.</p>
+       <div class="contact-item">
+        <svg class="contact-item-icon" viewbox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+        </svg>
+        <div><strong>Address</strong>
+         <p style="color: #555555; margin: 5px 0 0 0;">Dar es Salaam, Tanzania</p>
+        </div>
+       </div>
+       <div class="contact-item">
+        <svg class="contact-item-icon" viewbox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+        </svg>
+        <div><strong>Phone</strong>
+         <p style="color: #555555; margin: 5px 0 0 0;">+255 672 743 065</p>
+        </div>
+       </div>
+       <div class="contact-item">
+        <svg class="contact-item-icon" viewbox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+        </svg>
+        <div><strong>Email</strong>
+         <p style="color: #555555; margin: 5px 0 0 0;">victorialekule606@gmail.com</p>
+        </div>
+       </div>
+       <div class="contact-item">
+        <svg class="contact-item-icon" viewbox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+        </svg>
+        <div><strong>24/7 Support</strong>
+         <p style="color: #555555; margin: 5px 0 0 0;">Available anytime for your questions</p>
+        </div>
+       </div>
+      </div>
+      <div>
+       <form onsubmit="handleContactSubmit(event)">
+        <div class="form-group"><label for="contact-name">Name</label> <input type="text" id="contact-name" required>
+        </div>
+        <div class="form-group"><label for="contact-email">Email</label> <input type="email" id="contact-email" required>
+        </div>
+        <div class="form-group"><label for="contact-subject">Subject</label> <input type="text" id="contact-subject" required>
+        </div>
+        <div class="form-group"><label for="contact-message">Message</label> <textarea id="contact-message" required></textarea>
+        </div><button type="submit" class="btn btn-primary" style="width: auto;">Send Message</button>
+       </form>
+      </div>
+     </div>
+    </div>
+   </section>
+  </div>
+  
+  <!-- Footer -->
+  <footer class="footer">
+   <div class="footer-content">
+    <div class="footer-section">
+     <div class="logo" style="color: #308231; margin-bottom: 20px; display: flex; align-items: center; gap: 10px;"><img src="img/kimondo-logo-white.png" alt="Kimondo Adventure" style="height: 60px; width: auto;" onerror="this.style.display='none'">
+     </div>
+     <p id="footer-about">Your trusted safari partner in Tanzania. We create unforgettable experiences that connect you with Africa's incredible wildlife and landscapes.</p>
+    </div>
+    <div class="footer-section">
+     <h3>Quick Links</h3><a href="#" onclick="showPage('about'); return false;">About</a> <a href="#" onclick="showPage('safaris'); return false;">Safaris</a> <a href="#" onclick="showPage('destinations'); return false;">Destinations</a> <a href="#" onclick="showPage('blog'); return false;">Blog</a> <a href="#" onclick="showPage('contact'); return false;">Contact</a>
+    </div>
+    <div class="footer-section">
+     <h3>Contact Info</h3>
+     <p>Dar es Salaam, Tanzania</p>
+     <p>+255 672 743 065</p>
+     <p>victorialekule606@gmail.com</p>
+    </div>
+   </div>
+   <div class="footer-bottom">
+    <div>
+     © 2025 KIMONDO | <span style="cursor: pointer;" onclick="showPage('home')">Privacy</span> | <span style="cursor: pointer;" onclick="showPage('home')">Terms</span>
+    </div>
+    <div class="footer-social">
+     <svg class="social-icon" viewbox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z" />
+     </svg>
+     <svg class="social-icon" viewbox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+     </svg>
+     <svg class="social-icon" viewbox="0 0 24 24"><path d="M22.46 6c-.85.38-1.78.64-2.75.76 1-.6 1.76-1.55 2.12-2.68-.93.55-1.96.95-3.06 1.17-.88-.94-2.13-1.53-3.51-1.53-2.66 0-4.81 2.16-4.81 4.81 0 .38.04.75.13 1.1-4-.2-7.54-2.12-9.91-5.04-.42.72-.66 1.55-.66 2.44 0 1.67.85 3.14 2.14 4-.79-.03-1.53-.24-2.18-.6v.06c0 2.33 1.66 4.28 3.86 4.72-.4.11-.83.17-1.27.17-.31 0-.62-.03-.92-.08.62 1.94 2.42 3.35 4.55 3.39-1.67 1.31-3.77 2.09-6.05 2.09-.39 0-.78-.02-1.17-.07 2.18 1.4 4.77 2.21 7.55 2.21 9.06 0 14-7.5 14-14 0-.21 0-.42-.02-.63.96-.69 1.8-1.56 2.46-2.55z" />
+     </svg>
+     <svg class="social-icon" viewbox="0 0 24 24"><path d="M9.04 21.54c0 .28-.24.5-.53.5H6.77c-.29 0-.53-.22-.53-.5V10.2h2.8v11.34zm-1.4-12.9c-.92 0-1.66-.74-1.66-1.66s.74-1.66 1.66-1.66 1.66.74 1.66 1.66-.74 1.66-1.66 1.66zM20.5 22h-2.95c-.3 0-.54-.24-.54-.54v-5.7c0-1.28.05-2.92-1.78-2.92-1.42 0-1.7 1.11-1.77 2.14v6.48c0 .3-.24.54-.54.54h-2.82c-.3 0-.54-.24-.54-.54V10.2c0-.3.24-.54.54-.54h2.82c.3 0 .54.24.54.54v.92c.6-.92 1.52-1.47 2.96-1.47 3.16 0 3.62 2.13 3.62 4.92v7.43c0 .3-.24.54-.54.54z" />
+     </svg>
+    </div>
+   </div>
+  </footer>
+  
+  <!-- Enquiry Modal -->
+  <div id="enquiry-modal" class="modal">
+   <div class="modal-content">
+    <svg class="modal-close" viewbox="0 0 24 24" onclick="closeEnquiryModal()"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+    </svg>
+    <h2 style="color: #308231; margin-bottom: 30px;">Safari Enquiry</h2>
+    <form onsubmit="handleEnquirySubmit(event)">
+     <div class="form-group"><label for="enquiry-trip">Trip Name</label> <input type="text" id="enquiry-trip" value="Classic Serengeti Safari" required>
+     </div>
+     <div class="form-row">
+      <div class="form-group"><label for="enquiry-name">Name</label> <input type="text" id="enquiry-name" required>
+      </div>
+      <div class="form-group"><label for="enquiry-email">Email</label> <input type="email" id="enquiry-email" required>
+      </div>
+     </div>
+     <div class="form-row">
+      <div class="form-group"><label for="enquiry-country">Country</label> <input type="text" id="enquiry-country" required>
+      </div>
+      <div class="form-group"><label for="enquiry-contact">Contact Number</label> <input type="tel" id="enquiry-contact" required>
+      </div>
+     </div>
+     <div class="form-row">
+      <div class="form-group"><label for="enquiry-adults">Adults</label> <input type="number" id="enquiry-adults" min="1" value="2" required>
+      </div>
+      <div class="form-group"><label for="enquiry-children">Children</label> <input type="number" id="enquiry-children" min="0" value="0" required>
+      </div>
+     </div>
+     <div class="form-group"><label for="enquiry-subject">Subject</label> <input type="text" id="enquiry-subject" required>
+     </div>
+     <div class="form-group"><label for="enquiry-message">Message</label> <textarea id="enquiry-message" required></textarea>
+     </div><button type="submit" class="btn btn-secondary" style="width: 100%;">Send Enquiry</button>
+    </form>
+   </div>
+  </div>
+  <script src="script.js"></script>
+
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'99cf0b78d5d28a59',t:'MTc2Mjg3NzI3MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
