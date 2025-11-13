@@ -1,9 +1,9 @@
     const defaultConfig = {
-      company_email: "victorialekule606@gmail.com",
-      company_phone: "+255 672 743 065",
-      company_location: "Dar es Salaam",
-      hero_headline: "Safari Dreams Begin Here!",
-      hero_subtext: "Discover Tanzania, not just its places, but its spirit.",
+      company_email: "robertmbise19@gmail.com",
+      company_phone: "+255 762 040 425",
+      company_location: "Zanzibar Tanzania",
+      hero_headline: "Where Every Journey Shines Like a Star !",
+      hero_subtext: "Welcome to Kimondo Adventures Tours & Safaris — Your Zanzibar Experience Awaits",
       about_title: "About Kimondo Adventures",
       mission_text: "To offer unforgettable safari experiences while promoting sustainable tourism",
       footer_about: "Your trusted safari partner in Tanzania. We create unforgettable experiences that connect you with Africa's incredible wildlife and landscapes.",
@@ -13,7 +13,7 @@
       text_color: "#000000",
       secondary_text_color: "#555555",
       font_family: "Open Sans",
-      font_size: 16
+      font_size: 14
     };
 
     async function onConfigChange(config) {
